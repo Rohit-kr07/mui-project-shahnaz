@@ -1,6 +1,6 @@
 
 import Button from "@mui/material/Button";
-import { colors } from "../../Theme/Colors";
+import  colors  from "../../Theme/Colors";
 
 const Custombutton = ({ children, ...props }) => {
   return (
