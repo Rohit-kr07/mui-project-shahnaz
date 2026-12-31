@@ -1,7 +1,7 @@
 
 import { useId } from "react";
 import { Box, TextField, Typography } from "@mui/material";
-import { colors } from "../../Theme/Colors";
+import  colors  from "../../Theme/Colors";
 
 const CustomInputBox = ({
   label,

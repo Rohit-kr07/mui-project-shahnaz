@@ -6,7 +6,7 @@ import {
   FormControlLabel,
 } from "@mui/material";
 
-import { colors } from "../../Theme/Colors";
+import colors from "../../Theme/Colors";
 import CustomInputBox from "../../Components/Common/customInputBox";
 import CustomButton from "../../Components/Common/custombutton";
 
